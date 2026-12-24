@@ -1,2 +1,2 @@
-# Daftar lisensi aktif Dapur 8-Bit. Dibuat otomatis, jangan diedit manual.
+# Daftar lisensi aktif 8Bit. Dibuat otomatis, jangan diedit manual.
 d55b24c4dd677a9d615c8c74d3682c6665e4bbec0dcb86f1dcc1c1ed2e7d2016
